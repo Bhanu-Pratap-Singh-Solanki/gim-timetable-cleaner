@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "pages/api/clean.ts": {
+      "maxDuration": 30
+    }
+  }
+}
